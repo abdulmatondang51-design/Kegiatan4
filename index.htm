@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LKS Proyek: Desain Prototipe AI Humanis</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f0f4f8; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #1e293b; }
+        .lks-card { background: white; border-top: 8px solid #6366f1; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); padding: 50px; margin-top: 30px; margin-bottom: 30px; }
+        .header-title { color: #4338ca; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; }
+        .section-title { color: #1e1b4b; border-left: 5px solid #6366f1; padding-left: 15px; margin-top: 35px; margin-bottom: 20px; font-weight: 700; }
+        .foundation-box { background: linear-gradient(135deg, #e0e7ff 0%, #f0f4ff 100%); border: 1px solid #c7d2fe; padding: 20px; border-radius: 10px; margin-bottom: 25px; }
+        .pillar-title { font-weight: 700; color: #3730a3; display: flex; align-items: center; gap: 10px; }
+        .form-label { font-weight: 600; color: #334155; margin-top: 10px; }
+        textarea { resize: none; border: 1px solid #cbd5e1; border-radius: 8px; transition: all 0.3s; }
+        textarea:focus { border-color: #6366f1; box-shadow: 0 0 0 0.25rem rgba(99, 102, 241, 0.2); }
+        
+        /* PDF Print Optimization */
+        @media print {
+            .no-print { display: none; }
+            body { background: white; padding: 0; }
+            .lks-card { box-shadow: none; padding: 0; margin: 0; border: none; width: 100%; }
+            .foundation-box { background: #f8fafc !important; border: 1px solid #ddd !important; }
+            textarea { border: 1px solid #ccc !important; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-lg-11">
+            <div id="lks-content" class="lks-card">
+                
+                <div class="text-center mb-5">
+                    <h1 class="header-title">LEMBAR KERJA PROYEK DIGITAL</h1>
+                    <h4 class="text-secondary">Mata Pelajaran: Koding & Kecerdasan Artifisial (KA)</h4>
+                    <h5 class="fw-bold" style="color: #6366f1;">Topik: Merancang Prototipe AI Berbasis Fondasi HCAI</h5>
+                </div>
+
+                <div class="row g-3 mb-5 p-3 bg-light rounded border">
+                    <div class="col-md-5">
+                        <label class="form-label">Nama Anggota Kelompok:</label>
+                        <input type="text" class="form-control" placeholder="Nama 1, Nama 2, ...">
+                    </div>
+                    <div class="col-md-3">
+                        <label class="form-label">Kelas:</label>
+                        <input type="text" class="form-control" placeholder="XI - ...">
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">Tema Proyek AI:</label>
+                        <select class="form-select">
+                            <option selected disabled>Pilih Tema...</option>
+                            <option>AI Tutor Belajar Berbasis Karakter</option>
+                            <option>AI Pendeteksi Kesehatan Mental Remaja</option>
+                            <option>AI Deteksi Hoaks/Berita Palsu</option>
+                            <option>Tema Pilihan Sendiri (Lainnya)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <h4 class="section-title">Langkah 1: Menentukan Fondasi Utama (Interkoneksi 3 Prinsip)</h4>
+                <p class="text-muted">Sebelum membuat desain visual, tentukan bagaimana aplikasi Anda akan menghubungkan ketiga pilar HCAI berikut:</p>
+                
+                <div class="foundation-box">
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <h6 class="pillar-title">⚖️ Keadilan (Fairness)</h6>
+                            <p class="small">Bagaimana aplikasi Anda memastikan tidak ada diskriminasi data?</p>
+                            <textarea class="form-control" rows="4" placeholder="Contoh: Menggunakan data latih dari berbagai suku dan kondisi ekonomi..."></textarea>
+                        </div>
+                        <div class="col-md-4">
+                            <h6 class="pillar-title">🤝 Keterlibatan Pengguna</h6>
+                            <p class="small">Bagaimana AI menjelaskan keputusannya (XAI) kepada pengguna?</p>
+                            <textarea class="form-control" rows="4" placeholder="Contoh: Menampilkan dashboard grafik alasan mengapa skor mental rendah..."></textarea>
+                        </div>
+                        <div class="col-md-4">
+                            <h6 class="pillar-title">🛡️ Privasi Data</h6>
+                            <p class="small">Bagaimana Anda menjamin keamanan data sensitif pengguna?</p>
+                            <textarea class="form-control" rows="4" placeholder="Contoh: Enkripsi end-to-end dan fitur penghapusan data otomatis..."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Analisis Interkoneksi: Jelaskan bagaimana ketiga prinsip di atas saling mendukung agar aplikasi AI Anda dipercaya (Trustworthy) oleh masyarakat!</label>
+                    <textarea class="form-control" rows="3" placeholder="Contoh: Privasi menjamin keamanan pengguna, sehingga mereka berani memberikan input data yang jujur, yang kemudian diolah secara adil oleh sistem..."></textarea>
+                </div>
+
+                <h4 class="section-title">Langkah 2: Rencana Prototipe Visual</h4>
+                <p class="text-muted small">Tentukan elemen visual apa saja yang akan Anda tampilkan di Canva/Figma/Karton untuk merepresentasikan fondasi HCAI Anda.</p>
+                
+                <div class="table-responsive">
+                    <table class="table table-bordered align-middle">
+                        <thead class="table-dark">
+                            <tr>
+                                <th width="30%">Nama Fitur / Layar</th>
+                                <th>Deskripsi Visual & Kaitannya dengan HCAI</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><input type="text" class="form-control" placeholder="Contoh: Layar Awal (Consent)"></td>
+                                <td><textarea class="form-control" rows="2" placeholder="Menampilkan tombol persetujuan privasi sebelum kamera aktif..."></textarea></td>
+                            </tr>
+                            <tr>
+                                <td><input type="text" class="form-control" placeholder="Contoh: Layar Dashboard AI"></td>
+                                <td><textarea class="form-control" rows="2" placeholder="Menampilkan rincian skor Explainable AI (XAI) agar pengguna paham..."></textarea></td>
+                            </tr>
+                            <tr>
+                                <td><input type="text" class="form-control" placeholder="Fitur Tambahan"></td>
+                                <td><textarea class="form-control" rows="2" placeholder="Tombol bantuan operator manusia (Human-in-the-loop)..."></textarea></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h4 class="section-title">Langkah 3: Refleksi Pengembang Etis</h4>
+                <div class="mb-3">
+                    <label class="form-label">Jika di masa depan algoritma AI Anda membuat kesalahan yang merugikan pengguna, mekanisme 'Human-in-the-loop' apa yang Anda sediakan dalam desain Anda untuk memperbaikinya?</label>
+                    <textarea class="form-control" rows="3" placeholder="Tuliskan prosedur bantuan manusia atau tombol pembatalan keputusan AI..."></textarea>
+                </div>
+
+                <div class="text-center mt-5 no-print">
+                    <hr>
+                    <button onclick="window.print()" class="btn btn-indigo btn-lg px-5 text-white shadow" style="background-color: #4338ca;">
+                        💾 Simpan Sebagai PDF Proyek
+                    </button>
+                    <p class="text-muted small mt-3">Dokumen ini akan menjadi lampiran dari desain visual (Canva/Figma) yang Anda buat.</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
